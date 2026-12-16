@@ -1,6 +1,6 @@
 # Assignment 1: Object-Oriented Student Management System
 
-**Author:** [Albina Yelaman], [ST-2607]
+**Author:** Albina Yelaman, ST-2607
 
 ## A. Project Overview
 This Java console application models a basic academic record and course enrollment system using object-oriented design. It is organized into three classes that divide data storage, course aggregation, and cohort-level reporting:
